@@ -1,0 +1,100 @@
+name: Bug report
+description: Report incorrect or unexpected behavior
+title: "[Bug]: "
+labels:
+  - bug
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue.
+
+        Please do not include passwords, private tokens,
+        personal information or sensitive vulnerability details.
+
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Affected tool
+      options:
+        - Dashboard
+        - JSON Formatter
+        - JWT Decoder
+        - Base64 Converter
+        - Regex Tester
+        - Hash Generator
+        - UUID Generator
+        - Timestamp Converter
+        - Color Converter
+        - Text Diff
+        - URL Encoder
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug description
+      description: Describe the problem clearly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the tool
+        2. Enter example input
+        3. Perform the action
+        4. Observe the problem
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome, Firefox, Edge, Safari
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Windows, macOS, Linux, Android, iOS
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or screenshots
+      description: Remove sensitive information before submitting.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched for existing reports of this issue.
+          required: true
+        - label: I removed sensitive information.
+          required: true

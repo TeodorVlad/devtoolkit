@@ -1,0 +1,522 @@
+.uuid-tool {
+  padding: 38px 0 50px;
+  animation: uuidAppear .3s ease;
+}
+
+@keyframes uuidAppear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.uuid-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 40px 0 25px;
+}
+
+.uuid-icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  background: linear-gradient(135deg,#302344,#21192f);
+  border: 1px solid #59417e;
+  border-radius: 18px;
+  color: #c4a8ff;
+  font: bold 34px monospace;
+}
+
+.uuid-label {
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.uuid-header h1 {
+  font-size: clamp(30px,4vw,42px);
+  letter-spacing: -1.5px;
+  margin: 7px 0;
+}
+
+.uuid-header p {
+  color: #9692a3;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.uuid-privacy {
+  background: #102019;
+  border: 1px solid #244433;
+  color: #86cba3;
+  padding: 13px 16px;
+  border-radius: 9px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.uuid-button {
+  background: #19171f;
+  border: 1px solid #363240;
+  border-radius: 8px;
+  color: #d3cedf;
+  padding: 11px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.uuid-button:hover:not(:disabled) {
+  background: #272034;
+  border-color: #8b6bd0;
+  color: #d8c5ff;
+}
+
+.uuid-button.primary {
+  background: #a78bfa;
+  border-color: #a78bfa;
+  color: #160e25;
+}
+
+.uuid-button.primary:hover:not(:disabled) {
+  background: #c4b5fd;
+  color: #160e25;
+}
+
+.uuid-tool button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.uuid-settings {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr;
+  gap: 20px;
+  padding: 20px;
+  background: #14131a;
+  border: 1px solid #302d39;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.uuid-setting {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.uuid-setting label {
+  color: #9992aa;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+.uuid-setting select,
+.uuid-setting input,
+.uuid-validation-input input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 14px;
+  background: #19171f;
+  border: 1px solid #363240;
+  border-radius: 8px;
+  color: #d3cedf;
+  font-size: 12px;
+}
+
+.uuid-setting select {
+  cursor: pointer;
+}
+
+.uuid-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding: 18px 20px;
+  background: #14131a;
+  border: 1px solid #302d39;
+  border-radius: 10px;
+}
+
+.uuid-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9992aa;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.uuid-options input {
+  accent-color: #a78bfa;
+}
+
+.uuid-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 22px 0;
+}
+
+.uuid-stats {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.uuid-stats > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #14131a;
+  border: 1px solid #302d39;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.uuid-stats span {
+  color: #9992aa;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.uuid-stats strong {
+  color: #c4a8ff;
+  font-size: 26px;
+}
+
+.uuid-panel {
+  background: #111016;
+  border: 1px solid #302d39;
+  border-radius: 12px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.uuid-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px;
+  background: #19171f;
+  border-bottom: 1px solid #302d39;
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.uuid-panel-header span {
+  color: #9992aa;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.uuid-results {
+  max-height: 480px;
+  min-height: 200px;
+  overflow: auto;
+}
+
+.uuid-result {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 18px;
+  border-bottom: 1px solid #292733;
+}
+
+.uuid-result:last-child {
+  border-bottom: 0;
+}
+
+.uuid-result:hover {
+  background: #19171f;
+}
+
+.uuid-index {
+  color: #777486;
+  font: 11px Consolas,monospace;
+  min-width: 28px;
+}
+
+.uuid-result code {
+  flex: 1;
+  min-width: 0;
+  color: #c4a8ff;
+  font: 13px/1.7 Consolas,monospace;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+.uuid-copy {
+  background: #24212d;
+  border: 1px solid #383343;
+  border-radius: 6px;
+  color: #aaa3ba;
+  padding: 6px 12px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.uuid-copy:hover {
+  background: #302344;
+  color: #d8c5ff;
+  border-color: #7556b5;
+}
+
+.uuid-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  padding: 25px;
+  text-align: center;
+}
+
+.uuid-empty > div {
+  font-size: 36px;
+  color: #59417e;
+}
+
+.uuid-empty h3 {
+  color: #d4c3f5;
+  font-size: 16px;
+  margin: 14px 0 8px;
+}
+
+.uuid-empty p {
+  color: #9992aa;
+  font-size: 12px;
+  margin: 0;
+}
+
+.uuid-status {
+  margin-top: 20px;
+  padding: 15px 18px;
+  border-radius: 9px;
+  background: #211b30;
+  border: 1px solid #59417e;
+  color: #d8c5ff;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.uuid-status.success {
+  background: #102019;
+  border-color: #244433;
+  color: #86cba3;
+}
+
+.uuid-status.error {
+  background: #261619;
+  border-color: #633039;
+  color: #fca5a5;
+}
+
+.uuid-validator {
+  margin-top: 25px;
+}
+
+.uuid-validator-body {
+  padding: 20px;
+}
+
+.uuid-validator-body > p {
+  color: #9992aa;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 16px;
+}
+
+.uuid-validation-input {
+  display: flex;
+  gap: 10px;
+}
+
+.uuid-validation-input input {
+  flex: 1;
+  font-family: Consolas,monospace;
+}
+
+.uuid-validation-input input::placeholder {
+  color: #605b70;
+}
+
+.uuid-validation-details {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.uuid-validation-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  background: #19171f;
+  border: 1px solid #302d39;
+  border-radius: 8px;
+}
+
+.uuid-validation-details span {
+  color: #9992aa;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.uuid-validation-details strong,
+.uuid-validation-details code {
+  color: #c4a8ff;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.uuid-validation-details > button {
+  justify-self: start;
+}
+
+.uuid-reference {
+  margin-top: 25px;
+}
+
+.uuid-reference-item {
+  padding: 20px;
+  border-bottom: 1px solid #292733;
+}
+
+.uuid-reference-item:last-child {
+  border-bottom: 0;
+}
+
+.uuid-reference-item strong {
+  color: #c4a8ff;
+  font-size: 14px;
+}
+
+.uuid-reference-item p {
+  color: #9992aa;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 8px 0 0;
+}
+
+.uuid-reference-item a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #a78bfa;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.uuid-reference-item a:hover {
+  text-decoration: underline;
+}
+
+.uuid-footer {
+  text-align: center;
+  color: #777486;
+  font-size: 11px;
+  margin-top: 30px;
+}
+
+.uuid-tool button:focus-visible,
+.uuid-tool input:focus-visible,
+.uuid-tool select:focus-visible,
+.uuid-tool a:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 3px;
+}
+
+@media (max-width: 850px) {
+  .uuid-settings {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .uuid-tool {
+    padding-top: 24px;
+  }
+
+  .uuid-header {
+    gap: 14px;
+    margin-top: 28px;
+  }
+
+  .uuid-icon {
+    width: 54px;
+    height: 54px;
+    font-size: 26px;
+    border-radius: 12px;
+  }
+
+  .uuid-header h1 {
+    font-size: 27px;
+  }
+
+  .uuid-header p {
+    font-size: 12px;
+  }
+
+  .uuid-settings {
+    grid-template-columns: 1fr;
+  }
+
+  .uuid-stats {
+    gap: 8px;
+  }
+
+  .uuid-stats > div {
+    padding: 12px;
+  }
+
+  .uuid-stats strong {
+    font-size: 20px;
+  }
+
+  .uuid-stats span {
+    font-size: 9px;
+  }
+
+  .uuid-result {
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .uuid-result code {
+    font-size: 11px;
+  }
+
+  .uuid-validation-input {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uuid-tool {
+    animation: none;
+  }
+
+  .uuid-tool * {
+    transition: none;
+  }
+}

@@ -1,0 +1,81 @@
+name: New tool proposal
+description: Suggest a new developer utility
+title: "[Tool]: "
+labels:
+  - new-tool
+  - enhancement
+
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Proposed tool name
+      placeholder: YAML Formatter
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Tool category
+      options:
+        - Data
+        - Security
+        - Encoding
+        - Text
+        - Design
+        - New category
+    validations:
+      required: true
+
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose
+      description: Explain why developers would use this tool.
+    validations:
+      required: true
+
+  - type: textarea
+    id: features
+    attributes:
+      label: Proposed functionality
+      placeholder: |
+        - Feature one
+        - Feature two
+        - Feature three
+    validations:
+      required: true
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example inputs and outputs
+
+  - type: dropdown
+    id: processing
+    attributes:
+      label: Can processing remain local?
+      options:
+        - Yes
+        - No
+        - Unsure
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Potential dependencies
+
+  - type: textarea
+    id: risks
+    attributes:
+      label: Security or privacy considerations
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I may be interested in implementing this tool.

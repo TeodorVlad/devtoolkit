@@ -1,0 +1,373 @@
+.rx-tool {
+  padding: 38px 0 50px;
+  animation: rxAppear .3s ease;
+}
+
+@keyframes rxAppear {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.rx-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 40px 0 25px;
+}
+
+.rx-icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  background: linear-gradient(135deg,#302344,#21192f);
+  border: 1px solid #59417e;
+  border-radius: 18px;
+  color: #c4a8ff;
+  font: bold 32px monospace;
+}
+
+.rx-label {
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.rx-header h1 {
+  font-size: clamp(30px,4vw,42px);
+  letter-spacing: -1.5px;
+  margin: 7px 0;
+}
+
+.rx-header p {
+  color: #9692a3;
+  font-size: 14px;
+  margin: 0;
+}
+
+.rx-privacy {
+  background: #102019;
+  border: 1px solid #244433;
+  color: #86cba3;
+  padding: 13px 16px;
+  border-radius: 9px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.rx-fieldset {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.rx-button,
+.rx-toolbar select {
+  background: #19171f;
+  border: 1px solid #363240;
+  border-radius: 8px;
+  color: #d3cedf;
+  padding: 11px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.rx-button:hover:not(:disabled) {
+  border-color: #8b6bd0;
+  background: #272034;
+}
+
+.rx-button.primary {
+  background: #a78bfa;
+  border-color: #a78bfa;
+  color: #160e25;
+}
+
+.rx-button.primary:hover:not(:disabled) {
+  background: #c4b5fd;
+}
+
+.rx-tool button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.rx-panel {
+  background: #111016;
+  border: 1px solid #302d39;
+  border-radius: 12px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.rx-panel:focus-within {
+  border-color: #8b6bd0;
+}
+
+.rx-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 16px;
+  background: #19171f;
+  border-bottom: 1px solid #302d39;
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.rx-expression {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  color: #a78bfa;
+  font: 16px Consolas, monospace;
+}
+
+.rx-expression input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  color: #e2d9f3;
+  font: inherit;
+}
+
+.rx-flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.rx-flag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #19171f;
+  border: 1px solid #363240;
+  border-radius: 8px;
+  padding: 9px 13px;
+  color: #9992aa;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.rx-flag strong {
+  font: bold 14px monospace;
+}
+
+.rx-flag.active {
+  background: #302344;
+  color: #d8c5ff;
+  border-color: #7556b5;
+}
+
+.rx-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 20px 0;
+}
+
+.rx-editors {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 18px;
+}
+
+.rx-editors textarea,
+.rx-preview {
+  display: block;
+  width: 100%;
+  height: 300px;
+  padding: 20px;
+  margin: 0;
+  border: 0;
+  outline: 0;
+  background: #111016;
+  color: #e2d9f3;
+  font: 13px/1.9 Consolas,monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  overflow: auto;
+  resize: vertical;
+}
+
+.rx-editors textarea::placeholder {
+  color: #605b70;
+}
+
+.rx-preview mark {
+  background: #59417e;
+  color: #f0e5ff;
+  border-radius: 3px;
+  box-shadow: inset 0 -2px #a78bfa;
+}
+
+.rx-panel-footer {
+  background: #14131a;
+  border-top: 1px solid #302d39;
+  padding: 12px 16px;
+  color: #9992aa;
+  font-size: 11px;
+}
+
+.rx-stats {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.rx-stats > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #14131a;
+  border: 1px solid #302d39;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.rx-stats span {
+  color: #9992aa;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.rx-stats strong {
+  color: #c4a8ff;
+  font-size: 22px;
+  overflow-wrap: anywhere;
+}
+
+.rx-results {
+  margin-top: 20px;
+  max-height: 600px;
+  overflow: auto;
+}
+
+.rx-match {
+  padding: 18px;
+  border-bottom: 1px solid #302d39;
+  overflow-wrap: anywhere;
+}
+
+.rx-match-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 12px;
+  color: #9992aa;
+}
+
+.rx-match-heading strong {
+  color: #a78bfa;
+}
+
+.rx-match code {
+  display: block;
+  padding: 10px;
+  background: #211b30;
+  color: #d8c5ff;
+  border-radius: 6px;
+  white-space: pre-wrap;
+}
+
+.rx-group {
+  margin-top: 10px;
+  color: #9992aa;
+  font: 12px Consolas,monospace;
+}
+
+.rx-empty {
+  padding: 20px;
+  color: #9992aa;
+  font-size: 13px;
+}
+
+.rx-status {
+  margin-top: 20px;
+  padding: 15px 18px;
+  border-radius: 9px;
+  background: #211b30;
+  border: 1px solid #59417e;
+  color: #d8c5ff;
+  font-size: 13px;
+}
+
+.rx-status.success {
+  background: #102019;
+  border-color: #244433;
+  color: #86cba3;
+}
+
+.rx-status.error {
+  background: #261619;
+  border-color: #633039;
+  color: #fca5a5;
+}
+
+.rx-reference {
+  margin-top: 25px;
+}
+
+.rx-reference-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 18px;
+  border-bottom: 1px solid #292733;
+  color: #9992aa;
+  font-size: 12px;
+}
+
+.rx-reference-row code {
+  min-width: 85px;
+  color: #c4a8ff;
+  font-size: 13px;
+}
+
+.rx-footer {
+  text-align: center;
+  color: #777486;
+  font-size: 11px;
+  margin-top: 30px;
+}
+
+.rx-tool button:focus-visible,
+.rx-tool select:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 3px;
+}
+
+@media (max-width: 850px) {
+  .rx-editors {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .rx-header { gap: 14px; }
+  .rx-icon { width: 54px; height: 54px; }
+  .rx-stats { gap: 8px; }
+  .rx-stats > div { padding: 12px; }
+  .rx-stats strong { font-size: 15px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rx-tool { animation: none; }
+  .rx-tool * { transition: none; }
+}

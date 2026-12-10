@@ -1,0 +1,79 @@
+# Proposed repository labels.
+# This file is a configuration reference.
+# Labels must be created or synchronized separately.
+
+- name: bug
+  color: d73a4a
+  description: Something is not working
+
+- name: enhancement
+  color: a2eeef
+  description: New feature or improvement
+
+- name: new-tool
+  color: a78bfa
+  description: Proposal for a developer utility
+
+- name: documentation
+  color: 0075ca
+  description: Documentation improvements
+
+- name: good first issue
+  color: 7057ff
+  description: Suitable for new contributors
+
+- name: help wanted
+  color: 008672
+  description: Additional contribution is welcome
+
+- name: security
+  color: b60205
+  description: Security-related work
+
+- name: accessibility
+  color: 5319e7
+  description: Accessibility improvements
+
+- name: performance
+  color: fbca04
+  description: Performance improvements
+
+- name: tests
+  color: 0e8a16
+  description: Automated testing
+
+- name: dependencies
+  color: 0366d6
+  description: Dependency updates
+
+- name: github-actions
+  color: 2088ff
+  description: GitHub Actions configuration
+
+- name: refactor
+  color: c5def5
+  description: Internal code improvements
+
+- name: priority-high
+  color: b60205
+  description: High priority
+
+- name: priority-medium
+  color: fbca04
+  description: Medium priority
+
+- name: priority-low
+  color: 0e8a16
+  description: Low priority
+
+- name: duplicate
+  color: cfd3d7
+  description: Duplicate issue or pull request
+
+- name: invalid
+  color: e4e669
+  description: Invalid or incomplete report
+
+- name: wontfix
+  color: ffffff
+  description: Not currently planned

@@ -1,0 +1,652 @@
+.ue-tool {
+  padding: 38px 0 50px;
+  animation: ueAppear .3s ease;
+}
+
+@keyframes ueAppear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ue-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 40px 0 25px;
+}
+
+.ue-icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  background: linear-gradient(135deg,#302344,#21192f);
+  border: 1px solid #59417e;
+  border-radius: 18px;
+  color: #c4a8ff;
+  font-size: 36px;
+}
+
+.ue-label {
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.ue-header h1 {
+  font-size: clamp(30px,4vw,42px);
+  letter-spacing: -1.5px;
+  margin: 7px 0;
+}
+
+.ue-header p {
+  color: #9692a3;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.ue-privacy {
+  background: #102019;
+  border: 1px solid #244433;
+  color: #86cba3;
+  padding: 13px 16px;
+  border-radius: 9px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.ue-button {
+  background: #19171f;
+  border: 1px solid #363240;
+  border-radius: 8px;
+  color: #d3cedf;
+  padding: 11px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.ue-button:hover:not(:disabled) {
+  background: #272034;
+  border-color: #8b6bd0;
+  color: #d8c5ff;
+}
+
+.ue-button.primary {
+  background: #a78bfa;
+  border-color: #a78bfa;
+  color: #160e25;
+}
+
+.ue-button.primary:hover:not(:disabled) {
+  background: #c4b5fd;
+  color: #160e25;
+}
+
+.ue-tool button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.ue-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 5px;
+  background: #111016;
+  border: 1px solid #302d39;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.ue-tabs button {
+  flex: 1;
+  background: transparent;
+  border: 0;
+  color: #9992aa;
+  padding: 14px 18px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.ue-tabs button:hover {
+  color: #d8c5ff;
+}
+
+.ue-tabs button.active {
+  background: #302344;
+  color: #d8c5ff;
+}
+
+.ue-settings {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px;
+  background: #14131a;
+  border: 1px solid #302d39;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.ue-settings label {
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.ue-settings select {
+  min-height: 44px;
+  width: 100%;
+  max-width: 280px;
+  padding: 10px 16px;
+  background: #19171f;
+  border: 1px solid #363240;
+  border-radius: 8px;
+  color: #d3cedf;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.ue-settings p,
+.ue-hint {
+  color: #9992aa;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.ue-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin: 20px 0;
+}
+
+.ue-editors {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 16px;
+}
+
+.ue-panel {
+  background: #111016;
+  border: 1px solid #302d39;
+  border-radius: 12px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.ue-panel:focus-within {
+  border-color: #59417e;
+}
+
+.ue-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px;
+  background: #19171f;
+  border-bottom: 1px solid #302d39;
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.ue-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ue-small-button {
+  background: #24212d;
+  border: 1px solid #383343;
+  border-radius: 6px;
+  color: #aaa3ba;
+  padding: 7px 11px;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.ue-small-button:hover:not(:disabled) {
+  background: #302344;
+  color: #d8c5ff;
+  border-color: #7556b5;
+}
+
+.ue-editor {
+  display: block;
+  width: 100%;
+  min-height: 290px;
+  padding: 18px;
+  resize: vertical;
+  background: #111016;
+  border: 0;
+  color: #d8c5ff;
+  outline: none;
+  font: 13px/1.8 Consolas,monospace;
+  overflow-wrap: anywhere;
+}
+
+.ue-editor.compact {
+  min-height: 120px;
+}
+
+.ue-editor::placeholder,
+.ue-input::placeholder {
+  color: #605b70;
+}
+
+.ue-panel-footer {
+  padding: 12px 16px;
+  background: #19171f;
+  border-top: 1px solid #302d39;
+  color: #9992aa;
+  font-size: 11px;
+}
+
+.ue-panel-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px;
+}
+
+.ue-panel-body .ue-toolbar {
+  margin: 0;
+}
+
+.ue-panel-body .ue-editor {
+  border: 1px solid #363240;
+  border-radius: 8px;
+}
+
+.ue-input {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 12px 15px;
+  background: #19171f;
+  border: 1px solid #363240;
+  border-radius: 8px;
+  color: #d8c5ff;
+  font: 13px Consolas,monospace;
+}
+
+.ue-stats {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.ue-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  background: #14131a;
+  border: 1px solid #302d39;
+  border-radius: 10px;
+}
+
+.ue-stat span {
+  color: #9992aa;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.ue-stat strong {
+  color: #c4a8ff;
+  font-size: 24px;
+  overflow-wrap: anywhere;
+}
+
+.ue-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 30px 0 18px;
+}
+
+.ue-section-heading h2 {
+  color: #e2d9f3;
+  font-size: 20px;
+  margin: 0;
+}
+
+.ue-reference {
+  display: grid;
+  grid-template-columns: repeat(6,minmax(0,1fr));
+  gap: 10px;
+}
+
+.ue-reference button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 100px;
+  padding: 12px 6px;
+  background: #14131a;
+  border: 1px solid #302d39;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.ue-reference button:hover {
+  border-color: #7556b5;
+  background: #211b30;
+}
+
+.ue-reference strong {
+  color: #e2d9f3;
+  font-size: 20px;
+}
+
+.ue-reference code {
+  color: #a78bfa;
+  font: 13px Consolas,monospace;
+}
+
+.ue-components {
+  display: grid;
+  gap: 10px;
+}
+
+.ue-component {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 20px;
+  background: #14131a;
+  border: 1px solid #302d39;
+  border-radius: 10px;
+}
+
+.ue-component > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.ue-component span {
+  color: #9992aa;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.ue-component code {
+  color: #c4a8ff;
+  font: 13px/1.7 Consolas,monospace;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+.ue-query-heading,
+.ue-query-row {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,2fr);
+  gap: 20px;
+  padding: 15px 20px;
+}
+
+.ue-query-heading {
+  background: #19171f;
+  border-bottom: 1px solid #302d39;
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.ue-query-row {
+  border-bottom: 1px solid #302d39;
+}
+
+.ue-query-row:last-child {
+  border-bottom: 0;
+}
+
+.ue-query-row code {
+  color: #d8c5ff;
+  font: 13px/1.7 Consolas,monospace;
+  overflow-wrap: anywhere;
+}
+
+.ue-builder-heading,
+.ue-builder-row {
+  display: grid;
+  grid-template-columns:
+    minmax(0,1fr)
+    minmax(0,1.5fr)
+    42px;
+  gap: 12px;
+  align-items: center;
+}
+
+.ue-builder-heading {
+  padding: 15px 20px;
+  background: #19171f;
+  border-bottom: 1px solid #302d39;
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.ue-builder-rows {
+  display: grid;
+  gap: 12px;
+  padding: 20px;
+}
+
+.ue-remove {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  background: #261619;
+  border: 1px solid #633039;
+  border-radius: 8px;
+  color: #fca5a5;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.ue-remove:hover {
+  background: #422129;
+}
+
+.ue-empty {
+  padding: 20px;
+  color: #9992aa;
+  font-size: 13px;
+  text-align: center;
+}
+
+.ue-status {
+  margin-top: 20px;
+  padding: 15px 18px;
+  border-radius: 9px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.ue-status.success {
+  background: #102019;
+  border: 1px solid #244433;
+  color: #86cba3;
+}
+
+.ue-status.error {
+  background: #261619;
+  border: 1px solid #633039;
+  color: #fca5a5;
+}
+
+.ue-info {
+  background: #14131a;
+  border: 1px solid #302d39;
+  border-radius: 12px;
+  padding: 22px;
+  margin-top: 25px;
+}
+
+.ue-info h3 {
+  color: #d4c3f5;
+  font-size: 15px;
+  margin: 0 0 12px;
+}
+
+.ue-info p {
+  color: #9992aa;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 8px 0;
+}
+
+.ue-footer {
+  text-align: center;
+  color: #777486;
+  font-size: 11px;
+  margin-top: 30px;
+}
+
+.ue-tool button:focus-visible,
+.ue-tool input:focus-visible,
+.ue-tool textarea:focus-visible,
+.ue-tool select:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: -2px;
+}
+
+@media (max-width: 850px) {
+  .ue-editors {
+    grid-template-columns: 1fr;
+  }
+
+  .ue-stats {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  .ue-reference {
+    grid-template-columns: repeat(4,minmax(0,1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .ue-tool {
+    padding-top: 24px;
+  }
+
+  .ue-header {
+    gap: 14px;
+    margin-top: 28px;
+  }
+
+  .ue-icon {
+    width: 54px;
+    height: 54px;
+    font-size: 26px;
+    border-radius: 12px;
+  }
+
+  .ue-header h1 {
+    font-size: 27px;
+  }
+
+  .ue-header p {
+    font-size: 12px;
+  }
+
+  .ue-tabs button {
+    padding: 12px 8px;
+    font-size: 11px;
+  }
+
+  .ue-editor {
+    min-height: 220px;
+    padding: 14px;
+    font-size: 12px;
+  }
+
+  .ue-stat {
+    padding: 14px;
+  }
+
+  .ue-stat strong {
+    font-size: 20px;
+  }
+
+  .ue-reference {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+  }
+
+  .ue-builder-heading,
+  .ue-builder-row {
+    gap: 7px;
+    grid-template-columns:
+      minmax(0,1fr)
+      minmax(0,1fr)
+      34px;
+  }
+
+  .ue-builder-rows {
+    padding: 12px;
+  }
+
+  .ue-builder-heading {
+    padding: 12px;
+  }
+
+  .ue-builder-row .ue-input {
+    padding: 10px 8px;
+    font-size: 11px;
+  }
+
+  .ue-remove {
+    width: 34px;
+    height: 38px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ue-tool {
+    animation: none;
+  }
+
+  .ue-tool * {
+    transition: none;
+  }
+}

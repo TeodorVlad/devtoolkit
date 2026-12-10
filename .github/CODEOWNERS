@@ -1,0 +1,11 @@
+# Default repository owner
+* @TeodorVlad
+
+# Infrastructure
+/.github/ @TeodorVlad
+
+# Application
+/apps/web/ @TeodorVlad
+
+# Documentation
+/docs/ @TeodorVlad

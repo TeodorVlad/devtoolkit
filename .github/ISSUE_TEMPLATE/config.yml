@@ -1,0 +1,10 @@
+blank_issues_enabled: true
+
+contact_links:
+  - name: Project Documentation
+    url: https://github.com/TeodorVlad/devtoolkit/tree/main/docs
+    about: Read the available documentation before opening an issue.
+
+  - name: Security Policy
+    url: https://github.com/TeodorVlad/devtoolkit/blob/main/SECURITY.md
+    about: Read the security reporting guidelines.

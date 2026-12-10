@@ -155,3 +155,20 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# DevToolkit generated files and local configuration
+dist/
+coverage/
+*.bak
+.env.local
+.env.*.local
+
+# Local audit reports
+audit-report.txt
+
+playwright-report/
+test-results/
+playwright/.cache/
+blob-report/
+
+accessibility-debug.json
