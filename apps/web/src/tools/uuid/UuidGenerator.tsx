@@ -525,7 +525,7 @@ export default function UuidGenerator({
       </div>
 
       <div className="uuid-footer">
-        DevToolkit - UUID Generator - v1.0.0
+        DevToolkit - UUID Generator - v1.0.1
       </div>
 
     </section>

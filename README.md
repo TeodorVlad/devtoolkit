@@ -71,8 +71,8 @@ DevToolkit is designed around local processing.
 - Cryptographic operations use the Web Crypto API.
 - Regular expression execution uses a Web Worker.
 
-External resources, such as hosted fonts, may still generate network
-requests. Local tool processing does not imply complete offline support.
+The application uses local system fonts. Hosting and initial asset loading
+require network access. Local processing does not imply offline support.
 
 Avoid entering sensitive information into environments you do not trust.
 
@@ -293,18 +293,18 @@ Open source. Local processing. Developer focused.
 ## Browser testing
 
 DevToolkit uses Playwright and axe-core to validate
-the production application in Chromium.
+the production application in Chromium, Firefox and WebKit.
 
 Run from `apps/web`:
 
-- `pnpm exec playwright install chromium`
+- `pnpm exec playwright install chromium firefox webkit`
 - `pnpm build`
 - `pnpm test:e2e`
 - `pnpm test:e2e:report`
 
 Browser tests cover dashboard navigation, all ten tool
 entry points, keyboard interaction, responsive navigation,
-Text Diff, external font requests and automated dashboard
+Text Diff, external font requests and automated dashboard and tool
 accessibility checks.
 
 Automated accessibility testing does not establish

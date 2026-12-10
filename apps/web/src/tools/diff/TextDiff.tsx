@@ -817,7 +817,7 @@ export default function TextDiff({
       </div>
 
       <div className="td-footer">
-        DevToolkit - Text Diff - v1.0.0
+        DevToolkit - Text Diff - v1.0.1
       </div>
 
     </section>

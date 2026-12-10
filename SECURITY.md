@@ -4,8 +4,8 @@
 
 DevToolkit is currently under active development.
 
-A stable release and formal long-term security support policy
-have not yet been established.
+Stable releases are published through GitHub Releases.
+A formal long-term security support policy has not been established.
 
 Security reports concerning the current development branch
 are welcome.

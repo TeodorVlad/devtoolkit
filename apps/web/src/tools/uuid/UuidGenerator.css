@@ -5,7 +5,7 @@
 
 @keyframes uuidAppear {
   from {
-    opacity: 0;
+    opacity: 1;
     transform: translateY(8px);
   }
 
@@ -252,7 +252,7 @@
 }
 
 .uuid-index {
-  color: #777486;
+  color: #9693a5;
   font: 11px Consolas,monospace;
   min-width: 28px;
 }
@@ -433,7 +433,7 @@
 
 .uuid-footer {
   text-align: center;
-  color: #777486;
+  color: #9693a5;
   font-size: 11px;
   margin-top: 30px;
 }

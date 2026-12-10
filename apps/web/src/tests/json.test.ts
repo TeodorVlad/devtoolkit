@@ -86,3 +86,55 @@ describe('JSON Formatter', () => {
     expect(formatBytes(1024)).toContain('KB')
   })
 })
+
+
+describe('JSON Formatter additional coverage', () => {
+  it('reports formatting errors', () => {
+    const result = formatJson('{invalid}')
+
+    expect(result.success).toBe(false)
+    expect(result.output).toBe('')
+    expect(result.error).toBeTruthy()
+    expect(result.size).toBe(0)
+    expect(result.lines).toBe(0)
+  })
+
+  it('reports minification errors', () => {
+    const result = minifyJson('[1,]')
+
+    expect(result.success).toBe(false)
+    expect(result.error).toBeTruthy()
+  })
+
+  it('reports output byte and line counts', () => {
+    const result = formatJson('{"a":1}', 2)
+
+    expect(result.lines).toBe(3)
+    expect(result.size).toBe(
+      getJsonSize(result.output)
+    )
+  })
+
+  it('preserves valid input during validation', () => {
+    const input = '  {"a":1}  '
+
+    expect(validateJson(input).output).toBe(input)
+  })
+
+  it('formats byte size boundaries', () => {
+    expect(formatBytes(1023)).toBe('1023 B')
+    expect(formatBytes(1024)).toBe('1.00 KB')
+    expect(formatBytes(1048576)).toBe('1.00 MB')
+  })
+
+  it('formats null and boolean values', () => {
+    expect(formatJson('null').output).toBe('null')
+    expect(minifyJson(' true ').output).toBe('true')
+  })
+
+  it('uses default indentation', () => {
+    expect(formatJson('{"a":1}').output).toBe(
+      '{\n  "a": 1\n}'
+    )
+  })
+})

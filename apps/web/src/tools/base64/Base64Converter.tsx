@@ -401,7 +401,7 @@ export default function Base64Converter({
       </div>
 
       <div className="b64-bottom-note">
-        DevToolkit · Base64 Converter · v1.0.0
+        DevToolkit · Base64 Converter · v1.0.1
       </div>
 
     </section>

@@ -1140,7 +1140,7 @@ export default function UrlEncoder({
       </div>
 
       <div className="ue-footer">
-        DevToolkit - URL Encoder - v1.0.0
+        DevToolkit - URL Encoder - v1.0.1
       </div>
 
     </section>

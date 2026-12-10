@@ -340,7 +340,7 @@ export default function JwtDecoder({
       )}
 
       <div className="jwt-bottom-note">
-        DevToolkit · JWT Decoder · v1.0.0
+        DevToolkit · JWT Decoder · v1.0.1
       </div>
 
     </section>

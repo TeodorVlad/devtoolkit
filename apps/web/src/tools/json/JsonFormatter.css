@@ -6,7 +6,7 @@
 
 @keyframes jsonAppear {
   from {
-    opacity: 0;
+    opacity: 1;
     transform: translateY(8px);
   }
   to {
@@ -342,7 +342,7 @@
 
 .json-bottom-note {
   margin-top: 30px;
-  color: #777486;
+  color: #9693a5;
   font-size: 11px;
   text-align: center;
   letter-spacing: 0.5px;

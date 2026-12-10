@@ -517,13 +517,38 @@ export default function ColorConverter({
 
             <div
               className="cc-contrast-preview"
-              style={{
-                backgroundColor: result.hex,
-                color: item.color,
-              }}
+              style={{ backgroundColor: result.hex }}
+              role="img"
+              aria-label={`${item.name} on ${result.hex}. Contrast ratio ${item.ratio.toFixed(2)} to 1. ${item.ratio >= 4.5 ? 'Passes' : 'Fails'} WCAG AA normal text contrast.`}
             >
-              <strong>Aa</strong>
-              <span>Sample text preview</span>
+              <svg
+                className="cc-contrast-sample"
+                viewBox="0 0 280 120"
+                width="280"
+                height="120"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <text
+                  x="140"
+                  y="58"
+                  textAnchor="middle"
+                  fontSize="48"
+                  fontWeight="700"
+                  fill={item.color}
+                >
+                  Aa
+                </text>
+                <text
+                  x="140"
+                  y="94"
+                  textAnchor="middle"
+                  fontSize="13"
+                  fill={item.color}
+                >
+                  Sample text preview
+                </text>
+              </svg>
             </div>
 
             <div className="cc-contrast-body">
@@ -610,7 +635,7 @@ export default function ColorConverter({
       </div>
 
       <div className="cc-footer">
-        DevToolkit - Color Converter - v1.0.0
+        DevToolkit - Color Converter - v1.0.1
       </div>
 
     </section>

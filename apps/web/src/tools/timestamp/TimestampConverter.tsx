@@ -538,7 +538,7 @@ export default function TimestampConverter({
       </div>
 
       <div className="ts-footer">
-        DevToolkit - Timestamp Converter - v1.0.0
+        DevToolkit - Timestamp Converter - v1.0.1
       </div>
 
     </section>

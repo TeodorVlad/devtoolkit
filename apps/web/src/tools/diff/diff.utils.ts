@@ -6,6 +6,7 @@ export type DiffType =
 export interface DiffLine {
   type: DiffType
   text: string
+  originalText?: string
   oldLine: number | null
   newLine: number | null
 }
@@ -145,6 +146,7 @@ export function compareTexts(
       lines.push({
         type: 'equal',
         text: b[j].text,
+        originalText: a[i].text,
         oldLine: a[i].number,
         newLine: b[j].number,
       })
@@ -213,7 +215,7 @@ export function createSideBySide(
 
     if (line.type === 'equal') {
       rows.push({
-        left: line,
+        left: { ...line, text: line.originalText ?? line.text },
         right: line,
       })
 

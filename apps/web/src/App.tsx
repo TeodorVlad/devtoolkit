@@ -186,7 +186,18 @@ function App() {
 
   return (
     <div className="app-shell">
-      <a className="skip-link" href="#main-content">
+      <a
+        className="skip-link"
+        href="#main-content"
+        tabIndex={0}
+        onClick={(event) => {
+          event.preventDefault()
+          mainRef.current?.focus()
+          mainRef.current?.scrollIntoView({
+            block: 'start',
+          })
+        }}
+      >
         Skip to main content
       </a>
 
@@ -240,7 +251,7 @@ function App() {
         <div className="sidebar-bottom">
           <div className="status-dot" />
           <span>Stable release</span>
-          <div className="version">v1.0.0</div>
+          <div className="version">v1.0.1</div>
         </div>
 
       </aside>
