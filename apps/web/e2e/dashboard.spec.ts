@@ -86,6 +86,7 @@ test('keyboard navigation opens a tool', async ({ page }) => {
 })
 
 test('skip link is keyboard accessible', async ({ page }) => {
+  await page.locator('.skip-link').waitFor({ state: 'attached' })
   await page.keyboard.press('Tab')
 
   await expect(

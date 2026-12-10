@@ -4,7 +4,7 @@
 }
 
 @keyframes rxAppear {
-  from { opacity: 0; transform: translateY(8px); }
+  from { opacity: 1; transform: translateY(8px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
@@ -342,7 +342,7 @@
 
 .rx-footer {
   text-align: center;
-  color: #777486;
+  color: #9693a5;
   font-size: 11px;
   margin-top: 30px;
 }

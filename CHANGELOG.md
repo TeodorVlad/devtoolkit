@@ -2,10 +2,31 @@
 
 This file documents notable changes to DevToolkit.
 
-The project intends to follow Semantic Versioning for
-published releases.
+The project follows Semantic Versioning for published releases.
 
 ## [Unreleased]
+
+### Fixed
+
+- Preserve full opacity during tool entrance animations.
+- Preserve original text in side-by-side comparisons when
+  ignoring case or whitespace.
+- Replace the generic browser page title.
+
+### Added
+
+- Firefox and WebKit browser test projects.
+- Automated accessibility checks for all ten tools.
+- Text Diff regression tests.
+- Additional JSON Formatter unit tests.
+- CodeQL security analysis workflow.
+- Page description and theme-color metadata.
+
+### Changed
+
+- Update GitHub Actions dependencies.
+- Expand continuous integration to three browser engines.
+- Update browser testing and security documentation.
 
 ## [1.0.0] - 2026-12-10
 
@@ -50,73 +71,4 @@ published releases.
 - Browser automation currently targets Chromium.
 - Automated accessibility testing does not establish full WCAG compliance.
 
-
-### Added
-
-- React and TypeScript application architecture.
-- Responsive developer utility dashboard.
-- Tool search and category navigation.
-- JSON Formatter.
-- JWT Decoder.
-- Base64 Converter.
-- Regex Tester.
-- Hash Generator.
-- UUID Generator.
-- Timestamp Converter.
-- Color Converter.
-- Text Diff.
-- URL Encoder.
-- Clipboard functionality.
-- File export functionality.
-- Local browser-based utility processing.
-- Vitest unit testing configuration.
-- V8 coverage reporting configuration.
-- Utility-level automated test suites.
-- GitHub Actions continuous integration configuration.
-- GitHub Pages deployment workflow.
-- Dependabot configuration.
-- Project architecture documentation.
-- Tool reference documentation.
-- Development guide.
-- Project roadmap.
-- Contribution guidelines.
-- Security policy.
-- Code of conduct.
-- Issue and pull request templates.
-- Code ownership configuration.
-
-### Fixed
-
-- UTF-8 encoding issues affecting dashboard icons.
-- TypeScript compilation issues involving Node-specific
-  APIs in JWT unit tests.
-
-### Security
-
-- Documented JWT signature verification limitations.
-- Documented SHA-1 usage limitations.
-- Added worker-based regular expression execution.
-- Added security reporting guidance.
-
-
-### Quality Improvements
-
-- Added 22 automated tests for browser API interactions.
-- Added clipboard and download behavior tests.
-- Added mocked Web Worker lifecycle and timeout tests.
-- Corrected lint tool documentation to reference Oxlint.
-- Verified the expanded automated test suite.
-- Verified utility line coverage: 87.58%.
-
-### Pending
-
-
-- Verify GitHub Actions workflows.
-- Complete accessibility review.
-- Complete security review.
-- Complete performance review.
-- Add browser integration tests.
-- Verify public deployment.
-- Publish the first stable release.
-
-[Unreleased]: https://github.com/TeodorVlad/devtoolkit
+[Unreleased]: https://github.com/TeodorVlad/devtoolkit/compare/v1.0.0...HEAD

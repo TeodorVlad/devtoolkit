@@ -412,7 +412,7 @@ export default function RegexTester({
       </div>
 
       <div className="rx-footer">
-        DevToolkit - Regex Tester - v1.0.0
+        DevToolkit - Regex Tester - v1.0.1
       </div>
 
     </section>

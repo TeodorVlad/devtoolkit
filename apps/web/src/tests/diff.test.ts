@@ -179,3 +179,57 @@ describe('Text Diff', () => {
     ).toThrow()
   })
 })
+
+
+describe('Text Diff original content regression', () => {
+  it('preserves original casing in the left column', () => {
+    const result = compareTexts('HELLO', 'hello', {
+      ...options,
+      ignoreCase: true,
+    })
+
+    const rows = createSideBySide(result.lines)
+
+    expect(result.identical).toBe(true)
+    expect(rows[0].left?.text).toBe('HELLO')
+    expect(rows[0].right?.text).toBe('hello')
+  })
+
+  it('preserves original whitespace in the left column', () => {
+    const original = '  hello   world  '
+    const modified = 'hello world'
+
+    const result = compareTexts(original, modified, {
+      ...options,
+      ignoreWhitespace: true,
+    })
+
+    const rows = createSideBySide(result.lines)
+
+    expect(rows[0].left?.text).toBe(original)
+    expect(rows[0].right?.text).toBe(modified)
+    expect(result.similarity).toBe(100)
+  })
+
+  it('preserves line numbers when ignoring empty lines', () => {
+    const result = compareTexts('a\n\nb', 'a\nb', {
+      ...options,
+      ignoreEmptyLines: true,
+    })
+
+    const rows = createSideBySide(result.lines)
+
+    expect(rows[1].left?.oldLine).toBe(3)
+    expect(rows[1].right?.newLine).toBe(2)
+  })
+
+  it('preserves both texts in JSON-serializable results', () => {
+    const result = compareTexts('ABC', 'abc', {
+      ...options,
+      ignoreCase: true,
+    })
+
+    expect(result.lines[0].originalText).toBe('ABC')
+    expect(result.lines[0].text).toBe('abc')
+  })
+})

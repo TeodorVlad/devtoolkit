@@ -306,7 +306,7 @@ export default function JsonFormatter({
       )}
 
       <div className="json-bottom-note">
-        DevToolkit · JSON Formatter · v1.0.0
+        DevToolkit · JSON Formatter · v1.0.1
       </div>
 
     </section>

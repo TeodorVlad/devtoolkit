@@ -6,7 +6,7 @@
 
 @keyframes b64Appear {
   from {
-    opacity: 0;
+    opacity: 1;
     transform: translateY(8px);
   }
 
@@ -247,7 +247,7 @@
 }
 
 .b64-panel-header .b64-panel-label {
-  color: #777486;
+  color: #9693a5;
 }
 
 .b64-panel-actions {
@@ -355,7 +355,7 @@
 .b64-bottom-note {
   margin-top: 30px;
   text-align: center;
-  color: #777486;
+  color: #9693a5;
   font-size: 11px;
   letter-spacing: 0.5px;
 }

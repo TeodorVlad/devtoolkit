@@ -6,7 +6,7 @@
 
 @keyframes jwtAppear {
   from {
-    opacity: 0;
+    opacity: 1;
     transform: translateY(8px);
   }
   to {
@@ -377,7 +377,7 @@
 .jwt-bottom-note {
   margin-top: 30px;
   text-align: center;
-  color: #777486;
+  color: #9693a5;
   font-size: 11px;
   letter-spacing: 0.5px;
 }

@@ -621,7 +621,7 @@ export default function HashGenerator({
       </div>
 
       <div className="hash-footer">
-        DevToolkit - Hash Generator - v1.0.0
+        DevToolkit - Hash Generator - v1.0.1
       </div>
 
     </section>
